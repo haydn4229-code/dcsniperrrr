@@ -1,0 +1,21 @@
+:root{--bg:#050805;--fg:#33ff66;--dim:#1c7a39;--line:#124a24;--warn:#ffcc33;--bad:#ff4d4d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 "Courier New",monospace;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}
+.wrap{max-width:1000px;margin:auto;padding:16px}
+h1{margin:0;font-size:26px;letter-spacing:4px;text-shadow:0 0 8px var(--fg)}
+.sub{color:var(--dim);margin-bottom:12px}
+.panel{border:1px solid var(--line);padding:12px;margin-bottom:12px;background:#07110a}
+.panel h2{margin:0 0 8px;font-size:13px;color:var(--dim);text-transform:uppercase;letter-spacing:2px}
+label{display:inline-block;margin:2px 14px 2px 0;cursor:pointer;user-select:none}
+input[type=checkbox]{accent-color:var(--fg)}
+select,input[type=text],input[type=number],textarea{background:#000;color:var(--fg);border:1px solid var(--line);font:inherit;padding:5px 8px;outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--fg)}
+textarea{width:100%;height:80px}input[type=text]{width:100%}
+button{background:#000;color:var(--fg);border:1px solid var(--fg);font:inherit;padding:6px 16px;cursor:pointer;text-transform:uppercase;letter-spacing:1px}
+button:hover{background:var(--fg);color:#000}button.stop{border-color:var(--bad);color:var(--bad)}button.stop:hover{background:var(--bad);color:#000}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:8px}
+#term{height:380px;overflow:auto;background:#000;border:1px solid var(--line);padding:10px;white-space:pre-wrap;word-break:break-all}
+.ok{color:var(--fg);font-weight:bold;text-shadow:0 0 6px var(--fg)}.no{color:var(--dim)}.w{color:var(--warn)}.b{color:var(--bad)}
+#stats{color:var(--dim);margin:6px 0}
+details summary{cursor:pointer;color:var(--dim);text-transform:uppercase;letter-spacing:2px;font-size:13px}
+.cur:after{content:"█";animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
